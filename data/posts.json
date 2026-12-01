@@ -1,14 +1,33 @@
 [
   {
+    "id": "2127632122823549130",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-01T05:13:22Z",
+    "text": "Should we rebrand Codex to Cursor",
+    "url": "https://x.com/thsottiaux/status/2127632122823549130",
+    "fetchedAt": "2026-12-01T06:10:50Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2127630384460668973",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-01T05:06:27Z",
+    "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+    "url": "https://x.com/thsottiaux/status/2127630384460668973",
+    "fetchedAt": "2026-12-01T06:10:50Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2125853628250599730",
     "author": "thsottiaux",
     "createdAt": "2026-11-26T07:26:16Z",
     "text": "Banked reset is online",
     "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "fetchedAt": "2026-11-26T10:46:23Z",
-    "classification": "banked_reset",
-    "eventStatus": "forecast",
-    "summaryZh": "Tibo 表示预存重置额度正在处理；到账仍需等待明确确认。"
+    "fetchedAt": "2026-12-01T06:10:50Z"
   },
   {
     "id": "2125784147889393806",
@@ -16,10 +35,7 @@
     "createdAt": "2026-11-26T02:50:10Z",
     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2",
     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "fetchedAt": "2026-11-26T10:46:23Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-01T06:10:50Z"
   },
   {
     "id": "2125299248782778588",
@@ -27,7 +43,7 @@
     "createdAt": "2026-11-24T18:43:21Z",
     "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
     "url": "https://x.com/thsottiaux/status/2125299248782778588",
-    "fetchedAt": "2026-11-26T10:46:23Z"
+    "fetchedAt": "2026-12-01T06:10:50Z"
   },
   {
     "id": "2125284868414394550",
@@ -1924,30 +1940,6 @@
     "summaryEn": "Usage reset: Codex stable again",
     "url": "https://x.com/thsottiaux/status/2031605592352313567",
     "source": "https://x.com/thsottiaux/status/2031605592352313567",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2031216405266481489",
-    "author": "thsottiaux",
-    "createdAt": "2026-03-11T05:38:13.000Z",
-    "text": "Usage reset: Incident fully resolved",
-    "summaryZh": "额度更新：故障完全恢复",
-    "summaryEn": "Usage reset: Incident fully resolved",
-    "url": "https://x.com/thsottiaux/status/2031216405266481489",
-    "source": "https://x.com/thsottiaux/status/2031216405266481489",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2030474136024400173",
-    "author": "thsottiaux",
-    "createdAt": "2026-03-08T02:42:13.000Z",
-    "text": "Usage reset: Reports of fast drain, reset while investigating",
-    "summaryZh": "额度更新：用量消耗过快报告，调查期间先重置",
-    "summaryEn": "Usage reset: Reports of fast drain, reset while investigating",
-    "url": "https://x.com/thsottiaux/status/2030474136024400173",
-    "source": "https://x.com/thsottiaux/status/2030474136024400173",
     "classification": "reset",
     "eventStatus": "completed"
   }
