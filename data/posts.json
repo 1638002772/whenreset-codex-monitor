@@ -1,14 +1,22 @@
 [
   {
+    "id": "2127647342405054646",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-01T06:13:50Z",
+    "text": "Global reset tomorrow around 4pm PST. We're so back",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "fetchedAt": "2026-12-02T02:53:26Z",
+    "classification": "usage_reset",
+    "eventStatus": "forecast",
+    "summaryZh": "全球额度重置预计将在明天生效。"
+  },
+  {
     "id": "2127632122823549130",
     "author": "thsottiaux",
     "createdAt": "2026-12-01T05:13:22Z",
     "text": "Should we rebrand Codex to Cursor",
     "url": "https://x.com/thsottiaux/status/2127632122823549130",
-    "fetchedAt": "2026-12-01T06:10:50Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-02T02:53:26Z"
   },
   {
     "id": "2127630384460668973",
@@ -16,10 +24,7 @@
     "createdAt": "2026-12-01T05:06:27Z",
     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-    "fetchedAt": "2026-12-01T06:10:50Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-02T02:53:26Z"
   },
   {
     "id": "2125853628250599730",
@@ -27,7 +32,7 @@
     "createdAt": "2026-11-26T07:26:16Z",
     "text": "Banked reset is online",
     "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "fetchedAt": "2026-12-01T06:10:50Z"
+    "fetchedAt": "2026-12-02T02:53:26Z"
   },
   {
     "id": "2125784147889393806",
@@ -35,7 +40,7 @@
     "createdAt": "2026-11-26T02:50:10Z",
     "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2",
     "url": "https://x.com/thsottiaux/status/2125784147889393806",
-    "fetchedAt": "2026-12-01T06:10:50Z"
+    "fetchedAt": "2026-12-02T02:53:26Z"
   },
   {
     "id": "2125299248782778588",
@@ -1928,18 +1933,6 @@
     "summaryEn": "Usage reset: Plugins launch",
     "url": "https://x.com/thsottiaux/status/2037346989244096581",
     "source": "https://x.com/thsottiaux/status/2037346989244096581",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2031605592352313567",
-    "author": "thsottiaux",
-    "createdAt": "2026-03-11T05:38:13.000Z",
-    "text": "Usage reset: Codex stable again",
-    "summaryZh": "额度更新：Codex 恢复稳定",
-    "summaryEn": "Usage reset: Codex stable again",
-    "url": "https://x.com/thsottiaux/status/2031605592352313567",
-    "source": "https://x.com/thsottiaux/status/2031605592352313567",
     "classification": "reset",
     "eventStatus": "completed"
   }
