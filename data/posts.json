@@ -1,14 +1,33 @@
 [
   {
+    "id": "2128180097371021400",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-02T17:30:49Z",
+    "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+    "url": "https://x.com/thsottiaux/status/2128180097371021400",
+    "fetchedAt": "2026-12-03T01:41:48Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2127987172976529572",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-02T04:44:12Z",
+    "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+    "url": "https://x.com/thsottiaux/status/2127987172976529572",
+    "fetchedAt": "2026-12-03T01:41:48Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2127647342405054646",
     "author": "thsottiaux",
     "createdAt": "2026-12-01T06:13:50Z",
     "text": "Global reset tomorrow around 4pm PST. We're so back",
     "url": "https://x.com/thsottiaux/status/2127647342405054646",
-    "fetchedAt": "2026-12-02T02:53:26Z",
-    "classification": "usage_reset",
-    "eventStatus": "forecast",
-    "summaryZh": "全球额度重置预计将在明天生效。"
+    "fetchedAt": "2026-12-03T01:41:48Z"
   },
   {
     "id": "2127632122823549130",
@@ -16,7 +35,7 @@
     "createdAt": "2026-12-01T05:13:22Z",
     "text": "Should we rebrand Codex to Cursor",
     "url": "https://x.com/thsottiaux/status/2127632122823549130",
-    "fetchedAt": "2026-12-02T02:53:26Z"
+    "fetchedAt": "2026-12-03T01:41:48Z"
   },
   {
     "id": "2127630384460668973",
@@ -24,7 +43,7 @@
     "createdAt": "2026-12-01T05:06:27Z",
     "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
     "url": "https://x.com/thsottiaux/status/2127630384460668973",
-    "fetchedAt": "2026-12-02T02:53:26Z"
+    "fetchedAt": "2026-12-03T01:41:48Z"
   },
   {
     "id": "2125853628250599730",
@@ -1909,30 +1928,6 @@
     "summaryEn": "Usage reset: 3M weekly users",
     "url": "https://x.com/thsottiaux/status/2041655710346572085",
     "source": "https://x.com/thsottiaux/status/2041655710346572085",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2039248564967424483",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-01T07:48:39.000Z",
-    "text": "Usage reset: More users hitting limits, cautious reset",
-    "summaryZh": "额度更新：触限用户增多，谨慎起见重置",
-    "summaryEn": "Usage reset: More users hitting limits, cautious reset",
-    "url": "https://x.com/thsottiaux/status/2039248564967424483",
-    "source": "https://x.com/thsottiaux/status/2039248564967424483",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2037346989244096581",
-    "author": "thsottiaux",
-    "createdAt": "2026-03-27T01:52:28.000Z",
-    "text": "Usage reset: Plugins launch",
-    "summaryZh": "额度更新：插件功能发布",
-    "summaryEn": "Usage reset: Plugins launch",
-    "url": "https://x.com/thsottiaux/status/2037346989244096581",
-    "source": "https://x.com/thsottiaux/status/2037346989244096581",
     "classification": "reset",
     "eventStatus": "completed"
   }

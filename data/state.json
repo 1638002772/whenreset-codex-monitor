@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-02T02:53:25Z",
+  "lastAttemptAt": "2026-12-03T01:41:48Z",
   "initialized": true,
   "seenIds": [
     "2108040921044639779",
@@ -121,31 +121,25 @@
     "2125853628250599730",
     "2127630384460668973",
     "2127632122823549130",
-    "2127647342405054646"
+    "2127647342405054646",
+    "2127987172976529572",
+    "2128180097371021400"
   ],
-  "lastSuccessAt": "2026-12-02T02:53:33Z",
+  "lastSuccessAt": "2026-12-03T01:41:49Z",
   "consecutiveFailures": 0,
   "lastError": null,
   "monitorState": "ok",
   "postsFetched": 5,
   "failureAlertSent": false,
-  "lastNewPostAt": "2026-12-01T06:13:50Z",
+  "lastNewPostAt": "2026-12-02T17:30:49Z",
   "lastNewPostIds": [
-    "2127647342405054646"
+    "2127987172976529572",
+    "2128180097371021400"
   ],
-  "lastNotifications": [
-    {
-      "eventId": "2127647342405054646",
-      "status": "forecast",
-      "feishu": null,
-      "emailCount": 0,
-      "publicEmailQueued": true,
-      "errors": []
-    }
-  ],
+  "lastNotifications": [],
   "pendingPublicEmailEvents": {},
   "lastPublicMailDelivery": {
-    "sent": 1,
+    "sent": 0,
     "failed": 0
   },
   "browserAlerts": [
