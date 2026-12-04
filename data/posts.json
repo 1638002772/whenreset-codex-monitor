@@ -1,14 +1,22 @@
 [
   {
+    "id": "2128395632465576043",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-03T07:47:17Z",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "fetchedAt": "2026-12-04T02:33:59Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2128180097371021400",
     "author": "thsottiaux",
     "createdAt": "2026-12-02T17:30:49Z",
     "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
     "url": "https://x.com/thsottiaux/status/2128180097371021400",
-    "fetchedAt": "2026-12-03T01:41:48Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-04T02:33:59Z"
   },
   {
     "id": "2127987172976529572",
@@ -16,10 +24,7 @@
     "createdAt": "2026-12-02T04:44:12Z",
     "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
     "url": "https://x.com/thsottiaux/status/2127987172976529572",
-    "fetchedAt": "2026-12-03T01:41:48Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-04T02:33:59Z"
   },
   {
     "id": "2127647342405054646",
@@ -27,7 +32,7 @@
     "createdAt": "2026-12-01T06:13:50Z",
     "text": "Global reset tomorrow around 4pm PST. We're so back",
     "url": "https://x.com/thsottiaux/status/2127647342405054646",
-    "fetchedAt": "2026-12-03T01:41:48Z"
+    "fetchedAt": "2026-12-04T02:33:59Z"
   },
   {
     "id": "2127632122823549130",
@@ -35,7 +40,7 @@
     "createdAt": "2026-12-01T05:13:22Z",
     "text": "Should we rebrand Codex to Cursor",
     "url": "https://x.com/thsottiaux/status/2127632122823549130",
-    "fetchedAt": "2026-12-03T01:41:48Z"
+    "fetchedAt": "2026-12-04T02:33:59Z"
   },
   {
     "id": "2127630384460668973",
@@ -1918,17 +1923,5 @@
     "source": "https://x.com/thsottiaux/status/2042067902392942790",
     "classification": "reset",
     "eventStatus": "announced"
-  },
-  {
-    "id": "2041655710346572085",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-07T23:13:48.000Z",
-    "text": "Usage reset: 3M weekly users",
-    "summaryZh": "额度更新：300 万周活用户",
-    "summaryEn": "Usage reset: 3M weekly users",
-    "url": "https://x.com/thsottiaux/status/2041655710346572085",
-    "source": "https://x.com/thsottiaux/status/2041655710346572085",
-    "classification": "reset",
-    "eventStatus": "completed"
   }
 ]
