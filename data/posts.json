@@ -1,14 +1,33 @@
 [
   {
+    "id": "2131157105940038072",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-10T22:40:23Z",
+    "text": "What else should we improvel?",
+    "url": "https://x.com/thsottiaux/status/2131157105940038072",
+    "fetchedAt": "2026-12-11T01:23:48Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131156698006159392",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-10T22:38:46Z",
+    "text": "Entering an era of leaps and breakthroughs",
+    "url": "https://x.com/thsottiaux/status/2131156698006159392",
+    "fetchedAt": "2026-12-11T01:23:48Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2130209164953841732",
     "author": "thsottiaux",
     "createdAt": "2026-12-08T07:53:36Z",
     "text": "Someone said \"big\" on slack, and I agree",
     "url": "https://x.com/thsottiaux/status/2130209164953841732",
-    "fetchedAt": "2026-12-08T07:55:15Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-11T01:23:48Z"
   },
   {
     "id": "2128718792188703039",
@@ -16,7 +35,7 @@
     "createdAt": "2026-12-04T05:11:24Z",
     "text": "Actually, make it $1M. See you there.",
     "url": "https://x.com/thsottiaux/status/2128718792188703039",
-    "fetchedAt": "2026-12-08T07:55:15Z"
+    "fetchedAt": "2026-12-11T01:23:48Z"
   },
   {
     "id": "2128395632465576043",
@@ -24,7 +43,7 @@
     "createdAt": "2026-12-03T07:47:17Z",
     "text": "My dot just confirmed that the reset is done",
     "url": "https://x.com/thsottiaux/status/2128395632465576043",
-    "fetchedAt": "2026-12-08T07:55:15Z"
+    "fetchedAt": "2026-12-11T01:23:48Z"
   },
   {
     "id": "2128180097371021400",
@@ -1891,29 +1910,5 @@
     "source": "https://x.com/thsottiaux/status/2046602907077038501",
     "classification": "reset",
     "eventStatus": "announced"
-  },
-  {
-    "id": "2046367145588916687",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-20T23:15:21.000Z",
-    "text": "Usage reset: 10-minute incident; 4M users mentioned next day",
-    "summaryZh": "额度更新：10 分钟故障；次日提到 400 万用户将再重置",
-    "summaryEn": "Usage reset: 10-minute incident; 4M users mentioned next day",
-    "url": "https://x.com/thsottiaux/status/2046367145588916687",
-    "source": "https://x.com/thsottiaux/status/2046367145588916687",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2044943514832871564",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-17T00:58:21.000Z",
-    "text": "Usage reset: Codex first anniversary",
-    "summaryZh": "额度更新：Codex 一周年",
-    "summaryEn": "Usage reset: Codex first anniversary",
-    "url": "https://x.com/thsottiaux/status/2044943514832871564",
-    "source": "https://x.com/thsottiaux/status/2044943514832871564",
-    "classification": "reset",
-    "eventStatus": "completed"
   }
 ]
