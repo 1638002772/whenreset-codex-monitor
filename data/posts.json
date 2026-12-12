@@ -1,5 +1,60 @@
 [
   {
+    "id": "2131634402371518654",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T06:17:00Z",
+    "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+    "url": "https://x.com/thsottiaux/status/2131634402371518654",
+    "fetchedAt": "2026-12-12T08:40:35Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131602423676641488",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T04:09:55Z",
+    "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+    "url": "https://x.com/thsottiaux/status/2131602423676641488",
+    "fetchedAt": "2026-12-12T08:40:35Z",
+    "classification": "usage_reset",
+    "eventStatus": "confirmed",
+    "summaryZh": "Tibo 发布了与 Codex 使用额度相关的消息，具体含义请结合英文原文。"
+  },
+  {
+    "id": "2131494304573215049",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-11T21:00:18Z",
+    "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+    "url": "https://x.com/thsottiaux/status/2131494304573215049",
+    "fetchedAt": "2026-12-12T08:40:35Z",
+    "classification": "usage_reset",
+    "eventStatus": "forecast",
+    "summaryZh": "Tibo 发布了与 Codex 使用额度相关的消息，具体含义请结合英文原文。"
+  },
+  {
+    "id": "2131491903376175315",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-11T20:50:45Z",
+    "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+    "url": "https://x.com/thsottiaux/status/2131491903376175315",
+    "fetchedAt": "2026-12-12T08:40:35Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131473806346813510",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-11T19:38:50Z",
+    "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+    "url": "https://x.com/thsottiaux/status/2131473806346813510",
+    "fetchedAt": "2026-12-12T08:40:35Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2131157105940038072",
     "author": "thsottiaux",
     "createdAt": "2026-12-10T22:40:23Z",
@@ -1850,65 +1905,5 @@
     "source": "https://x.com/thsottiaux/status/2061106703446450392",
     "classification": "reset",
     "eventStatus": "completed"
-  },
-  {
-    "id": "2060964284117782996",
-    "author": "thsottiaux",
-    "createdAt": "2026-05-31T05:59:10.000Z",
-    "text": "Usage reset: 5M users",
-    "summaryZh": "额度更新：500 万用户",
-    "summaryEn": "Usage reset: 5M users",
-    "url": "https://x.com/thsottiaux/status/2060964284117782996",
-    "source": "https://x.com/thsottiaux/status/2060964284117782996",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2058280452851638313",
-    "author": "thsottiaux",
-    "createdAt": "2026-05-23T20:14:35.000Z",
-    "text": "Usage reset: Compaction cache regression rolled back",
-    "summaryZh": "额度更新：压缩缓存优化导致消耗过快，已回滚",
-    "summaryEn": "Usage reset: Compaction cache regression rolled back",
-    "url": "https://x.com/thsottiaux/status/2058280452851638313",
-    "source": "https://x.com/thsottiaux/status/2058280452851638313",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2055707616605835333",
-    "author": "thsottiaux",
-    "createdAt": "2026-05-16T17:51:03.000Z",
-    "text": "New usage-reset update",
-    "summaryZh": "发布新一轮额度恢复消息",
-    "summaryEn": "New usage-reset update",
-    "url": "https://x.com/thsottiaux/status/2055707616605835333",
-    "source": "https://x.com/thsottiaux/status/2055707616605835333",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2048997818673537399",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-28T05:28:43.000Z",
-    "text": "Usage reset: Celebrating a good week",
-    "summaryZh": "额度更新：庆祝顺利的一周",
-    "summaryEn": "Usage reset: Celebrating a good week",
-    "url": "https://x.com/thsottiaux/status/2048997818673537399",
-    "source": "https://x.com/thsottiaux/status/2048997818673537399",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2046602907077038501",
-    "author": "thsottiaux",
-    "createdAt": "2026-04-21T14:52:11.000Z",
-    "text": "Usage reset: 10-minute incident; 4M users mentioned next day",
-    "summaryZh": "额度更新：10 分钟故障；次日提到 400 万用户将再重置",
-    "summaryEn": "Usage reset: 10-minute incident; 4M users mentioned next day",
-    "url": "https://x.com/thsottiaux/status/2046602907077038501",
-    "source": "https://x.com/thsottiaux/status/2046602907077038501",
-    "classification": "reset",
-    "eventStatus": "announced"
   }
 ]
