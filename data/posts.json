@@ -1,14 +1,33 @@
 [
   {
+    "id": "2131982894872789205",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-13T05:21:47Z",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "fetchedAt": "2026-12-13T13:53:49Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131944016975696273",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-13T02:47:17Z",
+    "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/rkUQgrxJoo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have https://t.co/ikHBTT6pjF",
+    "url": "https://x.com/thsottiaux/status/2131944016975696273",
+    "fetchedAt": "2026-12-13T13:53:49Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2131869234397696476",
     "author": "thsottiaux",
     "createdAt": "2026-12-12T21:50:08Z",
     "text": "Speeds are back within target. Go wild.",
     "url": "https://x.com/thsottiaux/status/2131869234397696476",
-    "fetchedAt": "2026-12-13T00:36:39Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-13T13:53:49Z"
   },
   {
     "id": "2131857045674680493",
@@ -16,10 +35,7 @@
     "createdAt": "2026-12-12T21:01:42Z",
     "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
     "url": "https://x.com/thsottiaux/status/2131857045674680493",
-    "fetchedAt": "2026-12-13T00:36:39Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-13T13:53:49Z"
   },
   {
     "id": "2131853249791828287",
@@ -27,10 +43,7 @@
     "createdAt": "2026-12-12T20:46:37Z",
     "text": "This was not real, but now it's real with GPT-6.3 Astra",
     "url": "https://x.com/thsottiaux/status/2131853249791828287",
-    "fetchedAt": "2026-12-13T00:36:39Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-13T13:53:49Z"
   },
   {
     "id": "2131845506997629286",
@@ -1876,29 +1889,5 @@
     "source": "https://x.com/thsottiaux/status/2071740419030053227",
     "classification": "reset",
     "eventStatus": "announced"
-  },
-  {
-    "id": "2071383430634344902",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-29T00:01:08.000Z",
-    "text": "New usage-reset update",
-    "summaryZh": "发布新一轮额度恢复消息",
-    "summaryEn": "New usage-reset update",
-    "url": "https://x.com/thsottiaux/status/2071383430634344902",
-    "source": "https://x.com/thsottiaux/status/2071383430634344902",
-    "classification": "card",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2071381664853319742",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-28T23:54:07.000Z",
-    "text": "Usage reset: Hard reset while investigating",
-    "summaryZh": "额度更新：调查期间的硬重置",
-    "summaryEn": "Usage reset: Hard reset while investigating",
-    "url": "https://x.com/thsottiaux/status/2071381664853319742",
-    "source": "https://x.com/thsottiaux/status/2071381664853319742",
-    "classification": "reset",
-    "eventStatus": "completed"
   }
 ]
