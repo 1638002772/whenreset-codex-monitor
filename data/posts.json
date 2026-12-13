@@ -1,5 +1,60 @@
 [
   {
+    "id": "2131869234397696476",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T21:50:08Z",
+    "text": "Speeds are back within target. Go wild.",
+    "url": "https://x.com/thsottiaux/status/2131869234397696476",
+    "fetchedAt": "2026-12-13T00:36:39Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131857045674680493",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T21:01:42Z",
+    "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+    "url": "https://x.com/thsottiaux/status/2131857045674680493",
+    "fetchedAt": "2026-12-13T00:36:39Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131853249791828287",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T20:46:37Z",
+    "text": "This was not real, but now it's real with GPT-6.3 Astra",
+    "url": "https://x.com/thsottiaux/status/2131853249791828287",
+    "fetchedAt": "2026-12-13T00:36:39Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131845506997629286",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T20:15:51Z",
+    "text": "Math is everwhere",
+    "url": "https://x.com/thsottiaux/status/2131845506997629286",
+    "fetchedAt": "2026-12-13T00:36:39Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2131814510151516209",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-12T18:12:41Z",
+    "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the",
+    "url": "https://x.com/thsottiaux/status/2131814510151516209",
+    "fetchedAt": "2026-12-13T00:36:39Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2131634402371518654",
     "author": "thsottiaux",
     "createdAt": "2026-12-12T06:17:00Z",
@@ -1843,66 +1898,6 @@
     "summaryEn": "Usage reset: Hard reset while investigating",
     "url": "https://x.com/thsottiaux/status/2071381664853319742",
     "source": "https://x.com/thsottiaux/status/2071381664853319742",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2070653282440405046",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-26T23:39:48.000Z",
-    "text": "Usage reset: Drain reports, mitigations applied",
-    "summaryZh": "额度更新：用量消耗报告，已应用缓解措施",
-    "summaryEn": "Usage reset: Drain reports, mitigations applied",
-    "url": "https://x.com/thsottiaux/status/2070653282440405046",
-    "source": "https://x.com/thsottiaux/status/2070653282440405046",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2067399435009622521",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-18T00:10:10.000Z",
-    "text": "Reset card: Double reset after a fix",
-    "summaryZh": "重置卡更新：问题修复后的双重重置",
-    "summaryEn": "Reset card: Double reset after a fix",
-    "url": "https://x.com/thsottiaux/status/2067399435009622521",
-    "source": "https://x.com/thsottiaux/status/2067399435009622521",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2066956441173323943",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-16T18:49:52.000Z",
-    "text": "Reset card: Double reset after a fix",
-    "summaryZh": "重置卡更新：问题修复后的双重重置",
-    "summaryEn": "Reset card: Double reset after a fix",
-    "url": "https://x.com/thsottiaux/status/2066956441173323943",
-    "source": "https://x.com/thsottiaux/status/2066956441173323943",
-    "classification": "card",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2062329981548802523",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-04T00:25:58.000Z",
-    "text": "Usage reset: Three small incidents in 24 hours",
-    "summaryZh": "额度更新：24 小时内三次小故障",
-    "summaryEn": "Usage reset: Three small incidents in 24 hours",
-    "url": "https://x.com/thsottiaux/status/2062329981548802523",
-    "source": "https://x.com/thsottiaux/status/2062329981548802523",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2061106703446450392",
-    "author": "thsottiaux",
-    "createdAt": "2026-05-31T15:25:06.000Z",
-    "text": "Usage reset: 5M users",
-    "summaryZh": "额度更新：500 万用户",
-    "summaryEn": "Usage reset: 5M users",
-    "url": "https://x.com/thsottiaux/status/2061106703446450392",
-    "source": "https://x.com/thsottiaux/status/2061106703446450392",
     "classification": "reset",
     "eventStatus": "completed"
   }

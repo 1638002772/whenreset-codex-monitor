@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-12T08:40:34Z",
+  "lastAttemptAt": "2026-12-13T00:36:38Z",
   "initialized": true,
   "seenIds": [
     "2108040921044639779",
@@ -133,35 +133,31 @@
     "2131491903376175315",
     "2131494304573215049",
     "2131602423676641488",
-    "2131634402371518654"
+    "2131634402371518654",
+    "2131814510151516209",
+    "2131845506997629286",
+    "2131853249791828287",
+    "2131857045674680493",
+    "2131869234397696476"
   ],
-  "lastSuccessAt": "2026-12-12T08:40:41Z",
+  "lastSuccessAt": "2026-12-13T00:36:41Z",
   "consecutiveFailures": 0,
   "lastError": null,
   "monitorState": "ok",
   "postsFetched": 5,
   "failureAlertSent": false,
-  "lastNewPostAt": "2026-12-12T06:17:00Z",
+  "lastNewPostAt": "2026-12-12T21:50:08Z",
   "lastNewPostIds": [
-    "2131473806346813510",
-    "2131491903376175315",
-    "2131494304573215049",
-    "2131602423676641488",
-    "2131634402371518654"
+    "2131814510151516209",
+    "2131845506997629286",
+    "2131853249791828287",
+    "2131857045674680493",
+    "2131869234397696476"
   ],
-  "lastNotifications": [
-    {
-      "eventId": "2131494304573215049",
-      "status": "confirmed",
-      "feishu": null,
-      "emailCount": 0,
-      "publicEmailQueued": true,
-      "errors": []
-    }
-  ],
+  "lastNotifications": [],
   "pendingPublicEmailEvents": {},
   "lastPublicMailDelivery": {
-    "sent": 1,
+    "sent": 0,
     "failed": 0
   },
   "browserAlerts": [
