@@ -1,5 +1,60 @@
 [
   {
+    "id": "2132579380165849579",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T20:52:00Z",
+    "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+    "url": "https://x.com/thsottiaux/status/2132579380165849579",
+    "fetchedAt": "2026-12-14T21:57:26Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2132557034906361913",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T19:23:12Z",
+    "text": "Skydive",
+    "url": "https://x.com/thsottiaux/status/2132557034906361913",
+    "fetchedAt": "2026-12-14T21:57:26Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2132542840286879982",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T18:26:48Z",
+    "text": "Livestream at 11am PST. Something fast.",
+    "url": "https://x.com/thsottiaux/status/2132542840286879982",
+    "fetchedAt": "2026-12-14T21:57:26Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2132541970656772548",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T18:23:21Z",
+    "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+    "url": "https://x.com/thsottiaux/status/2132541970656772548",
+    "fetchedAt": "2026-12-14T21:57:26Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2132540349994438860",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T18:16:54Z",
+    "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+    "url": "https://x.com/thsottiaux/status/2132540349994438860",
+    "fetchedAt": "2026-12-14T21:57:26Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2132327938427425201",
     "author": "thsottiaux",
     "createdAt": "2026-12-14T04:12:51Z",
@@ -1821,65 +1876,5 @@
     "source": "https://x.com/thsottiaux/status/2077114635308986427",
     "classification": "reset",
     "eventStatus": "completed"
-  },
-  {
-    "id": "2076735790567338203",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-13T18:29:31.000Z",
-    "text": "Reset card: 7M active users",
-    "summaryZh": "重置卡更新：700 万活跃用户",
-    "summaryEn": "Reset card: 7M active users",
-    "url": "https://x.com/thsottiaux/status/2076735790567338203",
-    "source": "https://x.com/thsottiaux/status/2076735790567338203",
-    "classification": "card",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2076418567143408112",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-12T21:28:59.000Z",
-    "text": "Reset card: Reset card did not apply correctly",
-    "summaryZh": "重置卡更新：重置卡使用时未正确生效",
-    "summaryEn": "Reset card: Reset card did not apply correctly",
-    "url": "https://x.com/thsottiaux/status/2076418567143408112",
-    "source": "https://x.com/thsottiaux/status/2076418567143408112",
-    "classification": "card",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2075820987833274448",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-11T05:54:25.000Z",
-    "text": "Usage reset: GPT-5.6 Sol launch (second of two)",
-    "summaryZh": "额度更新：GPT-5.6 Sol 发布（第二次）",
-    "summaryEn": "Usage reset: GPT-5.6 Sol launch (second of two)",
-    "url": "https://x.com/thsottiaux/status/2075820987833274448",
-    "source": "https://x.com/thsottiaux/status/2075820987833274448",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2075641131002700120",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-10T17:59:43.000Z",
-    "text": "Usage reset: GPT-5.6 Sol launch (first of two)",
-    "summaryZh": "额度更新：GPT-5.6 Sol 发布（第一次）",
-    "summaryEn": "Usage reset: GPT-5.6 Sol launch (first of two)",
-    "url": "https://x.com/thsottiaux/status/2075641131002700120",
-    "source": "https://x.com/thsottiaux/status/2075641131002700120",
-    "classification": "reset",
-    "eventStatus": "completed"
-  },
-  {
-    "id": "2075452680760443190",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-10T05:30:53.000Z",
-    "text": "Usage reset: GPT-5.6 Sol launch (first of two)",
-    "summaryZh": "额度更新：GPT-5.6 Sol 发布（第一次）",
-    "summaryEn": "Usage reset: GPT-5.6 Sol launch (first of two)",
-    "url": "https://x.com/thsottiaux/status/2075452680760443190",
-    "source": "https://x.com/thsottiaux/status/2075452680760443190",
-    "classification": "reset",
-    "eventStatus": "announced"
   }
 ]
