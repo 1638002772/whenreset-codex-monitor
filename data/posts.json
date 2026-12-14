@@ -1,14 +1,33 @@
 [
   {
+    "id": "2132327938427425201",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-14T04:12:51Z",
+    "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following",
+    "url": "https://x.com/thsottiaux/status/2132327938427425201",
+    "fetchedAt": "2026-12-14T04:52:02Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
+    "id": "2132238759802675613",
+    "author": "thsottiaux",
+    "createdAt": "2026-12-13T22:18:30Z",
+    "text": "Ended up handing out 600 codes. Here is a small recap of what happened. https://t.co/rpq96BXRVx",
+    "url": "https://x.com/thsottiaux/status/2132238759802675613",
+    "fetchedAt": "2026-12-14T04:52:02Z",
+    "classification": null,
+    "eventStatus": null,
+    "summaryZh": null
+  },
+  {
     "id": "2131982894872789205",
     "author": "thsottiaux",
     "createdAt": "2026-12-13T05:21:47Z",
     "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
     "url": "https://x.com/thsottiaux/status/2131982894872789205",
-    "fetchedAt": "2026-12-13T13:53:49Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-14T04:52:02Z"
   },
   {
     "id": "2131944016975696273",
@@ -16,10 +35,7 @@
     "createdAt": "2026-12-13T02:47:17Z",
     "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/rkUQgrxJoo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have https://t.co/ikHBTT6pjF",
     "url": "https://x.com/thsottiaux/status/2131944016975696273",
-    "fetchedAt": "2026-12-13T13:53:49Z",
-    "classification": null,
-    "eventStatus": null,
-    "summaryZh": null
+    "fetchedAt": "2026-12-14T04:52:02Z"
   },
   {
     "id": "2131869234397696476",
@@ -27,7 +43,7 @@
     "createdAt": "2026-12-12T21:50:08Z",
     "text": "Speeds are back within target. Go wild.",
     "url": "https://x.com/thsottiaux/status/2131869234397696476",
-    "fetchedAt": "2026-12-13T13:53:49Z"
+    "fetchedAt": "2026-12-14T04:52:02Z"
   },
   {
     "id": "2131857045674680493",
@@ -1863,30 +1879,6 @@
     "summaryEn": "Usage reset: GPT-5.6 Sol launch (first of two)",
     "url": "https://x.com/thsottiaux/status/2075452680760443190",
     "source": "https://x.com/thsottiaux/status/2075452680760443190",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2075330198887940337",
-    "author": "thsottiaux",
-    "createdAt": "2026-07-09T21:24:11.000Z",
-    "text": "Usage reset rollout completed",
-    "summaryZh": "本轮额度重置已完成传播",
-    "summaryEn": "Usage reset rollout completed",
-    "url": "https://x.com/thsottiaux/status/2075330198887940337",
-    "source": "https://x.com/thsottiaux/status/2075330198887940337",
-    "classification": "reset",
-    "eventStatus": "announced"
-  },
-  {
-    "id": "2071740419030053227",
-    "author": "thsottiaux",
-    "createdAt": "2026-06-29T23:39:41.000Z",
-    "text": "Reset card: Fast-drain investigation",
-    "summaryZh": "重置卡更新：用量消耗过快调查",
-    "summaryEn": "Reset card: Fast-drain investigation",
-    "url": "https://x.com/thsottiaux/status/2071740419030053227",
-    "source": "https://x.com/thsottiaux/status/2071740419030053227",
     "classification": "reset",
     "eventStatus": "announced"
   }
