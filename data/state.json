@@ -1,5 +1,5 @@
 {
-  "lastAttemptAt": "2026-12-15T15:59:33Z",
+  "lastAttemptAt": "2026-12-16T07:40:49Z",
   "initialized": true,
   "seenIds": [
     "2108040921044639779",
@@ -150,11 +150,11 @@
     "2132579380165849579"
   ],
   "lastSuccessAt": "2026-12-14T21:57:28Z",
-  "consecutiveFailures": 1,
-  "lastError": "X SSR format changed: could not decode text/time for 2132579380165849579",
+  "consecutiveFailures": 2,
+  "lastError": "X SSR format changed: could not decode text/time for 2132943121143239029",
   "monitorState": "error",
   "postsFetched": 5,
-  "failureAlertSent": false,
+  "failureAlertSent": true,
   "lastNewPostAt": "2026-12-14T20:52:00Z",
   "lastNewPostIds": [
     "2132540349994438860",
@@ -211,8 +211,15 @@
       "body": "✅ 已确认重置\n时间（北京时间）：2026-12-12 12:09\n中文释义：Tibo 发布了与 Codex 使用额度相关的消息，具体含义请结合英文原文。\n原文：Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq\nhttps://x.com/thsottiaux/status/2131602423676641488",
       "url": "https://x.com/thsottiaux/status/2131602423676641488",
       "createdAt": "2026-12-12T08:40:37Z"
+    },
+    {
+      "key": "fetch-error:2026-12-16T07:40:52Z",
+      "title": "WHENRESET 抓取暂时受阻",
+      "body": "❗️ WHENRESET 抓取暂时受阻\n连续失败：2 次\n原因：X SSR format changed: could not decode text/time for 2132943121143239029",
+      "url": null,
+      "createdAt": "2026-12-16T07:40:52Z"
     }
   ],
-  "failureAlertAt": "2026-10-16T09:54:40Z",
+  "failureAlertAt": "2026-12-16T07:40:52Z",
   "recoveryNoticeAt": "2026-10-18T07:03:11Z"
 }
